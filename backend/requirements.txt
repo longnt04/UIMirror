@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+python-dotenv
+requests
+itsdangerous
+opencv-python
+scikit-image
+pillow
+numpy
+httpx
+beautifulsoup4
+playwright
+python-Levenshtein
+python-multipart
